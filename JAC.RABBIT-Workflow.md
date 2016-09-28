@@ -32,7 +32,7 @@ c. turn on AutoFocus for the lens if applicable, otherwise use manual focus
 5. Open tether software:  
 1. Canon : ‘Digital Photo Professional 4 (DPP)’ and EOS Utility  
 
-![Canon Digital Photo Professional 4](https://github.com/josephaaroncampbell/JAC.RABBIT/blob/master/readMeGRFX/DPP4.png?raw=true) ![Canon EOS Utility](https://github.com/josephaaroncampbell/JAC.RABBIT/blob/master/readMeGRFX/CanonEOSUtil.png?raw=true)
+![Canon Digital Photo Professional 4 and Canon EOS Utility](https://github.com/josephaaroncampbell/JAC.RABBIT/blob/master/readMeGRFX/dppEOSutil.png?raw=true)
 
 ##START CAMERA CONNECTION
 
