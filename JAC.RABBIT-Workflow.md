@@ -57,5 +57,59 @@ g. See below:
 
 ![Black Strip Auto Rotate Horizontal and Vertical Examples](https://github.com/josephaaroncampbell/JAC.RABBIT/blob/master/readMeGRFX/blackHorizontalVertical.png?raw=true)
 
-What ever image edge the black strip is placed in will become the bottom edge of the final image. For example:
+What ever image frame edge the black strip is placed in will become the bottom edge of the final image. For example in the below screen shot, the left image is the RAW image capture with the black strip on the left image frame edge. Once the final output file is produced you can see that the left edge of the RAW image file has now become the bottom edge of the final output image:
+
 ![Auto Rotate Before and After](https://github.com/josephaaroncampbell/JAC.RABBIT/blob/master/readMeGRFX/autoRotateBeforeAfter.png?raw=true)
+
+##CALIBRATE COLOR and TONE RESPONSE
+
+2. Back in the Digital Photo Professional 4 window:  
+1. In the top right under ‘Camera Control’  
+h. Press the ‘Live View’ button to bring up the live view  
+i. Position a transparent color target squarely in the image frame  
+j. Focus the Lens on the color target.  
+k. Press the large Circular Button to capture an image  
+l. The image will appear in the middle of the DPP window  
+4. Under the ‘Histogram’ panel  
+a. When moving the mouse through the image preview the RGB data will be reported in the bottom left of the histogram panel  
+b. After photographing a color target object , read the white RGB and black RGB values and using EOS Utility adjust your camera exposure and recreate the image until those values are within 2-3 points of their respective expectations
+5. Under the ‘Tools’ pallet there is a ‘Perform Basic Adjustments’ tab:  
+a. Under ‘White balance adjustment’ select the eyedropper tool  
+b. select a middle grey from the color target object  
+c. ensure that all other adjustments are off and zeroed out  
+
+##CREATE FLATFIELD CORRECTION
+
+5. Once the white balance and exposure are correct create the flat field correction file :  
+1. Remove the color target from the image frame  
+2. Ensure that the black auto rotate indicators are not present in the image frame  
+3. Switch the camera lens to manual control and rotate the focus ring to put the image out of focus to hide dust and scratches on the table surface  
+4. Produce a capture of the light table   
+a. Ensure that the light table surface is empty and clear of any objects  
+b. Ensure that the exposure of the bare light table is 2  one-third stop increments brighter than the correct exposure found with the color target  
+5. Go to the master folder where the raw image file was saved  
+6. Rename the raw image of the light table to ‘flatfield’, all lower case. So the file should now be ‘flatfield.cr2’  
+7. Double click the ‘flatfield.bat’ file to create the ‘flatfield.tif’ image.   
+8. Move the ‘flatfield.tif’ image file to the ‘Source’ folder  
+9. Place the color target into the image frame and use it to refocus the camera lens  
+
+
+##RESET AND COMPLETE DIGITIZATION
+
+6. Exit out of ‘Remote Shooting’ in Digital Photo Professional’ (DPP)  
+7. Re-Enter ‘Remote Shooting’ and   
+1. Select the ‘Source’ folder created by the ‘Setup.bat’ file as the destination  
+2. Leave the file naming as is.  
+8. Within the master folder, double click the ‘jacRabbit.bat’ file to start the conversion monitoring script.   
+9. The ‘jacRabbit.bat’ command prompt will open and ask for:  
+1. The raw file type of your camera (ex cr2, nef, orf.. )  
+2. The output DPI for the final tiff image  
+3. The prefix if any for the sequential naming structure ( ex SDN-, ICHI-, HB_, DN-…_)  
+4. The starting number for the sequential naming ( ex 1, 85000, 27, etc)  
+5. Do you want a color target reference (‘yes’ or ‘no’). This will either add or not add  a color reference to the final image. This reference is converted to the output dpi of the final ‘.tiff’ image making it always One inch. It serves as a reference of scale and tonal range as compared to the object being digitized. Here is an example with and without:
+
+![With and Without Target](https://github.com/josephaaroncampbell/JAC.RABBIT/blob/master/readMeGRFX/withTarget.png?raw=true) 
+
+
+
+
