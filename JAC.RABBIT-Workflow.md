@@ -101,15 +101,24 @@ b. Ensure that the exposure of the bare light table is 2  one-third stop increme
 1. Select the ‘Source’ folder created by the ‘Setup.bat’ file as the destination  
 2. Leave the file naming as is.  
 8. Within the master folder, double click the ‘jacRabbit.bat’ file to start the conversion monitoring script.   
-9. The ‘jacRabbit.bat’ command prompt will open and ask for:  
-1. The raw file type of your camera (ex cr2, nef, orf.. )  
-2. The output DPI for the final tiff image  
-3. The prefix if any for the sequential naming structure ( ex SDN-, ICHI-, HB_, DN-…_)  
-4. The starting number for the sequential naming ( ex 1, 85000, 27, etc)  
-5. Do you want a color target reference (‘yes’ or ‘no’). This will either add or not add  a color reference to the final image. This reference is converted to the output dpi of the final ‘.tiff’ image making it always One inch. It serves as a reference of scale and tonal range as compared to the object being digitized. Here is an example with and without:
+9. The ‘jacRabbit.bat’ command prompt will open and ask for:   
+a. Is the photographic media's emulsion UP (facing camera) or DOWN? Yes or No.   
+b. The raw file type of your camera (ex: cr2, nef, orf.. )    
+c. The file type of the flatfield correction file (ex: cr2, dng, .tif..)    
+d. The output DPI for the final tiff image  (ex; 300, 600, 1200...)  
+e. The White level limit (%) (ex: 100%, 97%, ...)  
+f. The Black level limit (%) (0%, 2%, ...)  
+g. The output Gamma (ex: 1.0, 2.2, 2.4...)    
+h. The prefix if any for the sequential naming structure ( ex SDN-, ICHI-, hb, DN- ..._)    
+i. The starting number for the sequential naming ( ex 1, 85000, 27, etc)    
+j. The sequential filename increment (ex: 1, 2, 5 ...)    
+k. Do you want a color target reference (‘yes’ or ‘no’). This will either add or not add  a color reference to the final image. This reference is converted to the output dpi of the final ‘.tiff’ image making it always One inch. It serves as a reference of scale and tonal range as compared to the object being digitized. Here is an example without and with:  
 
-![With and Without Target](https://github.com/josephaaroncampbell/JAC.RABBIT/blob/master/readMeGRFX/withTarget.png?raw=true) 
+![With and Without Target](https://github.com/josephaaroncampbell/JAC.RABBIT/blob/master/readMeGRFX/withTarget.png?raw=true)   
 
+7. Now produce photography for each negative using the correct exposure and framing.  
+8. The ‘hotfolder’ batch file will convert each new raw image file in ‘source’ into a final tiff image and save them to the ‘output’ folder as they are produced while also moving the edited raw images into the ‘raw’ folder once converted.  
+9. To change the naming structure during production, you simply close the command prompt for ‘hotfolder.bat’ and restart the batch file.   
 
 
 
