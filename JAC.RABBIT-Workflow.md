@@ -117,8 +117,16 @@ k. Do you want a color target reference (‘yes’ or ‘no’). This will eithe
 ![With and Without Target](https://github.com/josephaaroncampbell/JAC.RABBIT/blob/master/readMeGRFX/withTarget.png?raw=true)   
 
 7. Now produce photography for each negative using the correct exposure and framing.  
-8. The ‘hotfolder’ batch file will convert each new raw image file in ‘source’ into a final tiff image and save them to the ‘output’ folder as they are produced while also moving the edited raw images into the ‘raw’ folder once converted.  
-9. To change the naming structure during production, you simply close the command prompt for ‘hotfolder.bat’ and restart the batch file.   
+8. The ‘jacRabbit’ batch file will convert each new raw image file in ‘source’ into a final tiff image and save them to the ‘output’ folder as they are produced while also moving the edited raw images into the ‘raw’ folder once converted.  
+9. To change the naming structure during production, you simply close the command prompt for ‘jacRabbit.bat’ and restart the batch file.   
+
+
+##SHUTDOWN AND BACKUP IMAGE FILES
+1. When photography is complete: 
+2. Exit out of DPP and power off the tethered camera
+3. Connect the laptop to the internal network via WIFI or Ethernet cable
+4. Copy the new digital images in the ‘output’ and ‘raw’ folder to a working folder on the server.
+5. You may now delete any and all files in the source ‘master’ folder on the laptop.
 
 
 
