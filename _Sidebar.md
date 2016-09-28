@@ -1,15 +1,17 @@
-[Set Up Physical WorkSpace](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/JAC.RABBIT-Workflow#setup-physical-workspace)
+JAC.RABBIT Workflow Sections:
 
-[Set Up Digital WorkSpace](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/JAC.RABBIT-Workflow#setup-digital-workspace)
+ [Set Up Physical WorkSpace](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/JAC.RABBIT-Workflow#setup-physical-workspace)
 
-[Start Camera Connection](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/JAC.RABBIT-Workflow#start-camera-connection)
+ [Set Up Digital WorkSpace](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/JAC.RABBIT-Workflow#setup-digital-workspace)
 
-[Set Up Image Frame/Auto Rotate Edges](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/JAC.RABBIT-Workflow#set-up-image-frame-and-auto-rotate-image-edges)
+ [Start Camera Connection](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/JAC.RABBIT-Workflow#start-camera-connection)
 
-[Calibrate Color and Tone Response](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/JAC.RABBIT-Workflow#calibrate-color-and-tone-response)
+ [Set Up Image Frame/Auto Rotate Edges](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/JAC.RABBIT-Workflow#set-up-image-frame-and-auto-rotate-image-edges)
 
-[Create Flatfield Correction File](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/JAC.RABBIT-Workflow#create-flatfield-correction)
+ [Calibrate Color and Tone Response](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/JAC.RABBIT-Workflow#calibrate-color-and-tone-response)
 
-[Reset and Complete Digitization](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/JAC.RABBIT-Workflow#reset-and-complete-digitization)
+ [Create Flatfield Correction File](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/JAC.RABBIT-Workflow#create-flatfield-correction)
 
-[Shutdown and Backup Image Files](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/JAC.RABBIT-Workflow#shutdown-and-backup-image-files)
+ [Reset and Complete Digitization](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/JAC.RABBIT-Workflow#reset-and-complete-digitization)
+
+ [Shutdown and Backup Image Files](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/JAC.RABBIT-Workflow#shutdown-and-backup-image-files)
