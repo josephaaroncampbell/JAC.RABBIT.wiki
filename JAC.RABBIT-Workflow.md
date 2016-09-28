@@ -22,15 +22,13 @@ c. turn on AutoFocus for the lens if applicable, otherwise use manual focus
  
 ![Batch File Icons](https://github.com/josephaaroncampbell/JAC.RABBIT/blob/master/readMeGRFX/batchIcons.png?raw=true)
 
-3.	Double click on ‘Setup.bat’. This will create all necessary subfolders and files needed to process the images produced during photography. This will include:
-1.	Three empty folders : ‘Source’, ‘Raw’, and ‘Output’
-2.	Empty Text files: ‘Source’ and ‘Output’
-4.	Copy or place a ‘target.tif’ file into the ‘Source’ folder. This is used to create the target reference that’s added to the final ‘.tiff’ file if requested. Ours looks like this: 
+3. Double click on ‘Setup.bat’. This will create all necessary subfolders and files needed to process the images produced during photography. This will include:  
+1. Three empty folders : ‘Source’, ‘Raw’, and ‘Output’  
+2. Empty Text files: ‘Source’ and ‘Output’  
+4. Copy or place a ‘target.tif’ file into the ‘Source’ folder. This is used to create the target reference that’s added to the final ‘.tiff’ file if requested. Ours looks like this:   
 
- 
-CHM color reference/scale image
-5.	Open tether software:
-1.	Canon : ‘Digital Photo Professional 4 (DPP)’ and EOS Utility
+![CHM Digital Color Target Reference](https://github.com/josephaaroncampbell/JAC.RABBIT/blob/master/readMeGRFX/target.png?raw=true)
 
-  
-      Remote shooting view of Digital Photo Professional 4                                 EOS Utility
+CHM color reference/scale image  
+5. Open tether software:  
+1. Canon : ‘Digital Photo Professional 4 (DPP)’ and EOS Utility  
