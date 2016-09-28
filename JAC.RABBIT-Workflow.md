@@ -43,3 +43,19 @@ c. turn on AutoFocus for the lens if applicable, otherwise use manual focus
 1. Destination: Select ‘Current Folder’  
 2. You do not need special file naming. Leave this as is.  
 3. Press OK in the ‘Specify Remote Shooting Folder’ window  
+
+##SET UP IMAGE FRAME and AUTO ROTATE IMAGE EDGES  
+1. Back in the Digital Photo Professional 4 window:  
+1. In the top right under ‘Camera Control’  
+a. Press the ‘Live View’ button to bring up the live view  
+b. Place your object in the image frame and adjust the camera height until there is a sufficient border between the object and the image frame edge.   
+c. Focus the Lens on the focal plane of the object  
+d. Place the two 6in x 2in black matte board pieces into the Left and Bottom image frame edges  
+e. Be sure that only a small sliver of the black matte board pieces are visible in the image frame  
+f. Tape the black matte board pieces into place on one edge so as to allow them to be ‘flipped’ over one edge  
+g. See below:  
+
+![Black Strip Auto Rotate Horizontal and Vertical Examples](https://github.com/josephaaroncampbell/JAC.RABBIT/blob/master/readMeGRFX/blackHorizontalVertical.png?raw=true)
+
+What ever image edge the black strip is placed in will become the bottom edge of the final image. For example:
+![Auto Rotate Before and After](https://github.com/josephaaroncampbell/JAC.RABBIT/blob/master/readMeGRFX/autoRotateBeforeAfter.png?raw=true)
