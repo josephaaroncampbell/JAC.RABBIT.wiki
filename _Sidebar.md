@@ -1,10 +1,10 @@
 **Overview:**
 
- [Description](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/JAC.RABBIT-Overview#description)
+ [Description](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/Overview#description)
 
- [Equipment Used](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/JAC.RABBIT-Overview#equipment-used)
+ [Equipment Used](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/Overview#equipment-used)
 
- [Software Used](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/JAC.RABBIT-Overview#software-used)
+ [Software Used](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/Overview#software-used)
 
 **Workflow:**
 
