@@ -28,7 +28,6 @@ c. turn on AutoFocus for the lens if applicable, otherwise use manual focus
 4. Copy or place a ‘target.tif’ file into the ‘Source’ folder. This is used to create the target reference that’s added to the final ‘.tiff’ file if requested. Ours looks like this:   
 
 ![CHM Digital Color Target Reference](https://github.com/josephaaroncampbell/JAC.RABBIT/blob/master/readMeGRFX/target.png?raw=true)
-
-CHM color reference/scale image  
+ 
 5. Open tether software:  
 1. Canon : ‘Digital Photo Professional 4 (DPP)’ and EOS Utility  
