@@ -27,7 +27,19 @@ c. turn on AutoFocus for the lens if applicable, otherwise use manual focus
 2. Empty Text files: ‘Source’ and ‘Output’  
 4. Copy or place a ‘target.tif’ file into the ‘Source’ folder. This is used to create the target reference that’s added to the final ‘.tiff’ file if requested. Ours looks like this:   
 
-![CHM Digital Color Target Reference](https://github.com/josephaaroncampbell/JAC.RABBIT/blob/master/readMeGRFX/target.png?raw=true)
+![CHM Digital Color Reference Target](https://github.com/josephaaroncampbell/JAC.RABBIT/blob/master/readMeGRFX/target.png?raw=true)
  
 5. Open tether software:  
 1. Canon : ‘Digital Photo Professional 4 (DPP)’ and EOS Utility  
+
+![Canon Digital Photo Professional 4](https://github.com/josephaaroncampbell/JAC.RABBIT/blob/master/readMeGRFX/DPP4.png?raw=true) ![Canon EOS Utility](https://github.com/josephaaroncampbell/JAC.RABBIT/blob/master/readMeGRFX/CanonEOSUtil.png?raw=true)
+
+##START CAMERA CONNECTION
+
+1. On the left side of the software window will be a file list  
+2. Find and select the master folder containing the folders and batch files used for this project.   
+3. At the top of the software window press the button “Remote Shooting”  
+4. EOS Utility will start and a new window appears:  
+1. Destination: Select ‘Current Folder’  
+2. You do not need special file naming. Leave this as is.  
+3. Press OK in the ‘Specify Remote Shooting Folder’ window  
