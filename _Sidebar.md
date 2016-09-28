@@ -1,4 +1,4 @@
-**JAC.RABBIT Overview:**
+**Overview:**
 
  [Description](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/JAC.RABBIT-Overview#description)
 
@@ -6,7 +6,7 @@
 
  [Software Used](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/JAC.RABBIT-Overview#software-used)
 
-**JAC.RABBIT Workflow:**
+**Workflow:**
 
  [Set Up Physical WorkSpace](https://github.com/josephaaroncampbell/JAC.RABBIT/wiki/JAC.RABBIT-Workflow#setup-physical-workspace)
 
