@@ -12,3 +12,25 @@ b. turn off timers and ensure the camera is on ‘single shutter’ mode
 c. turn on AutoFocus for the lens if applicable, otherwise use manual focus  
 8. Connect the camera to the usb cable  
 9. Connect the opposite end of the usb cable to the computer  
+
+
+##SETUP DIGITAL WORKSPACE  
+
+1. Once the camera and computer are connected:  
+1. Create a master working folder where new image files will be saved by the tether software.  
+2. Copy the ‘Setup.bat’, ‘flatfield.bat’, and ‘jacRabbit.bat’ files into the master working folder. These are windows batch files and look as the following:  
+ 
+![Batch File Icons](https://github.com/josephaaroncampbell/JAC.RABBIT/blob/master/readMeGRFX/batchIcons.png ?raw=true)
+
+3.	Double click on ‘Setup.bat’. This will create all necessary subfolders and files needed to process the images produced during photography. This will include:
+1.	Three empty folders : ‘Source’, ‘Raw’, and ‘Output’
+2.	Empty Text files: ‘Source’ and ‘Output’
+4.	Copy or place a ‘target.tif’ file into the ‘Source’ folder. This is used to create the target reference that’s added to the final ‘.tiff’ file if requested. Ours looks like this: 
+
+ 
+CHM color reference/scale image
+5.	Open tether software:
+1.	Canon : ‘Digital Photo Professional 4 (DPP)’ and EOS Utility
+
+  
+      Remote shooting view of Digital Photo Professional 4                                 EOS Utility
